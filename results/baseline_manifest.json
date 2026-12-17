@@ -1,0 +1,122 @@
+{
+  "generated_at_utc": "2026-12-16T05:15:38.678244+00:00",
+  "baseline_dir": "D:\\mini riset foresty 2026\\evidence\\baseline",
+  "key_exif_tag_schema": [
+    "Make",
+    "Model",
+    "Software",
+    "DateTime",
+    "Orientation",
+    "ImageDescription",
+    "DateTimeOriginal",
+    "CreateDate",
+    "ExifVersion",
+    "ColorSpace",
+    "GPSLatitude",
+    "GPSLongitude"
+  ],
+  "sample_count": 3,
+  "all_read_only_verified": true,
+  "samples": [
+    {
+      "filename": "sample01_camera_dummy.jpg",
+      "stem": "sample01_camera_dummy",
+      "path": "D:\\mini riset foresty 2026\\evidence\\baseline\\sample01_camera_dummy.jpg",
+      "file_size_bytes": 1841,
+      "sha256": "d3f92bd68d54fc9b4b0c94b577191af2638a6071350fa60ebf428b2987c39c42",
+      "sha256_after": "d3f92bd68d54fc9b4b0c94b577191af2638a6071350fa60ebf428b2987c39c42",
+      "read_only_verified": true,
+      "format": "JPEG",
+      "width": 160,
+      "height": 120,
+      "markers": [
+        "SOI",
+        "APP1_EXIF",
+        "DQT",
+        "SOF0",
+        "DHT",
+        "SOS"
+      ],
+      "has_app0_jfif": false,
+      "has_app1_exif": true,
+      "dqt_fingerprint": "6232b7e54b24",
+      "key_exif_tags": {
+        "Make": "FORESTY-LabCam",
+        "Model": "DummyPhone-X1",
+        "Software": "DummyCamOS 14.0",
+        "DateTime": "2026:12:14 10:00:00",
+        "Orientation": 1,
+        "ImageDescription": "Synthetic public campus landmark dummy photo (0% PII)",
+        "DateTimeOriginal": "2026:12:14 10:00:00",
+        "CreateDate": "2026:12:14 10:00:00",
+        "ExifVersion": "0232",
+        "ColorSpace": 1,
+        "GPSLatitude": "6\u00b058'23.00\"S",
+        "GPSLongitude": "107\u00b037'54.00\"E"
+      },
+      "exif_byte_order": "little-endian (II)"
+    },
+    {
+      "filename": "sample02_edited_dummy.jpg",
+      "stem": "sample02_edited_dummy",
+      "path": "D:\\mini riset foresty 2026\\evidence\\baseline\\sample02_edited_dummy.jpg",
+      "file_size_bytes": 1706,
+      "sha256": "0e6609a64c3ba68a852e5025557c865a3bbe16229fb684168a1f57b43f5224f8",
+      "sha256_after": "0e6609a64c3ba68a852e5025557c865a3bbe16229fb684168a1f57b43f5224f8",
+      "read_only_verified": true,
+      "format": "JPEG",
+      "width": 160,
+      "height": 120,
+      "markers": [
+        "SOI",
+        "APP1_EXIF",
+        "DQT",
+        "SOF0",
+        "DHT",
+        "SOS"
+      ],
+      "has_app0_jfif": false,
+      "has_app1_exif": true,
+      "dqt_fingerprint": "6232b7e54b24",
+      "key_exif_tags": {
+        "Make": "FORESTY-LabCam",
+        "Model": "DummyPhone-X1",
+        "Software": "DummyEditor 2.0",
+        "DateTime": "2026:12:14 10:15:00",
+        "Orientation": 1,
+        "ImageDescription": "Synthetic lightly edited dummy image (0% PII)",
+        "DateTimeOriginal": "2026:12:14 10:00:00",
+        "CreateDate": "2026:12:14 10:15:00",
+        "ExifVersion": "0232",
+        "ColorSpace": 1
+      },
+      "exif_byte_order": "little-endian (II)"
+    },
+    {
+      "filename": "sample03_screenshot_dummy.png",
+      "stem": "sample03_screenshot_dummy",
+      "path": "D:\\mini riset foresty 2026\\evidence\\baseline\\sample03_screenshot_dummy.png",
+      "file_size_bytes": 41324,
+      "sha256": "d134ff41d244f6a1160d3acd8388422b8008ec8b56e7fb68f3a36553893644c4",
+      "sha256_after": "d134ff41d244f6a1160d3acd8388422b8008ec8b56e7fb68f3a36553893644c4",
+      "read_only_verified": true,
+      "format": "PNG",
+      "width": 160,
+      "height": 120,
+      "markers": [
+        "IHDR",
+        "tEXt",
+        "IDAT",
+        "IEND"
+      ],
+      "has_app0_jfif": false,
+      "has_app1_exif": false,
+      "dqt_fingerprint": null,
+      "key_exif_tags": {},
+      "png_text_metadata": {
+        "Software": "DummyScreenshotTool 1.0",
+        "Description": "Synthetic non-PII screenshot sample for FORESTY MetaTriage"
+      }
+    }
+  ]
+}

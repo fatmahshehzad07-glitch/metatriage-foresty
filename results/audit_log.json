@@ -1,0 +1,130 @@
+{
+  "generated_at_utc": "2026-12-16T05:21:06.501613+00:00",
+  "baseline_manifest": "D:\\mini riset foresty 2026\\results\\baseline_manifest.json",
+  "transmitted_root": "D:\\mini riset foresty 2026\\evidence\\transmitted",
+  "total_files_audited": 15,
+  "all_read_only_verified": true,
+  "unmatched_files": [],
+  "entries": [
+    {
+      "role": "baseline",
+      "platform_mode": "baseline",
+      "filename": "sample01_camera_dummy.jpg",
+      "sha256_before": "d3f92bd68d54fc9b4b0c94b577191af2638a6071350fa60ebf428b2987c39c42",
+      "sha256_after": "d3f92bd68d54fc9b4b0c94b577191af2638a6071350fa60ebf428b2987c39c42",
+      "read_only_verified": true
+    },
+    {
+      "role": "baseline",
+      "platform_mode": "baseline",
+      "filename": "sample02_edited_dummy.jpg",
+      "sha256_before": "0e6609a64c3ba68a852e5025557c865a3bbe16229fb684168a1f57b43f5224f8",
+      "sha256_after": "0e6609a64c3ba68a852e5025557c865a3bbe16229fb684168a1f57b43f5224f8",
+      "read_only_verified": true
+    },
+    {
+      "role": "baseline",
+      "platform_mode": "baseline",
+      "filename": "sample03_screenshot_dummy.png",
+      "sha256_before": "d134ff41d244f6a1160d3acd8388422b8008ec8b56e7fb68f3a36553893644c4",
+      "sha256_after": "d134ff41d244f6a1160d3acd8388422b8008ec8b56e7fb68f3a36553893644c4",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "telegram_file",
+      "filename": "sample01_camera_dummy.jpg",
+      "sha256_before": "d3f92bd68d54fc9b4b0c94b577191af2638a6071350fa60ebf428b2987c39c42",
+      "sha256_after": "d3f92bd68d54fc9b4b0c94b577191af2638a6071350fa60ebf428b2987c39c42",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "telegram_file",
+      "filename": "sample02_edited_dummy.jpg",
+      "sha256_before": "0e6609a64c3ba68a852e5025557c865a3bbe16229fb684168a1f57b43f5224f8",
+      "sha256_after": "0e6609a64c3ba68a852e5025557c865a3bbe16229fb684168a1f57b43f5224f8",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "telegram_file",
+      "filename": "sample03_screenshot_dummy.png",
+      "sha256_before": "d134ff41d244f6a1160d3acd8388422b8008ec8b56e7fb68f3a36553893644c4",
+      "sha256_after": "d134ff41d244f6a1160d3acd8388422b8008ec8b56e7fb68f3a36553893644c4",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "telegram_photo",
+      "filename": "sample01_camera_dummy.jpg.jpg",
+      "sha256_before": "f5fe7747679c402d88e15ce81d2efc7dec5b9ed4eb3e2475ff1b4080d844ecbd",
+      "sha256_after": "f5fe7747679c402d88e15ce81d2efc7dec5b9ed4eb3e2475ff1b4080d844ecbd",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "telegram_photo",
+      "filename": "sample02_edited_dummy.jpg.jpg",
+      "sha256_before": "c276492652bfcbf8f1836ea2260ddf2ade20186aa1b185818ed1f955297ce230",
+      "sha256_after": "c276492652bfcbf8f1836ea2260ddf2ade20186aa1b185818ed1f955297ce230",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "telegram_photo",
+      "filename": "sample03_screenshot_dummy.jpg.jpg",
+      "sha256_before": "6337937d4b4281f2ba20e1b4039151c22f97ec2b0272a2550e07917854c35749",
+      "sha256_after": "6337937d4b4281f2ba20e1b4039151c22f97ec2b0272a2550e07917854c35749",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "wa_document",
+      "filename": "sample01_camera_dummy.jpg.jpeg",
+      "sha256_before": "d3f92bd68d54fc9b4b0c94b577191af2638a6071350fa60ebf428b2987c39c42",
+      "sha256_after": "d3f92bd68d54fc9b4b0c94b577191af2638a6071350fa60ebf428b2987c39c42",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "wa_document",
+      "filename": "sample02_edited_dummy.jpg.jpeg",
+      "sha256_before": "0e6609a64c3ba68a852e5025557c865a3bbe16229fb684168a1f57b43f5224f8",
+      "sha256_after": "0e6609a64c3ba68a852e5025557c865a3bbe16229fb684168a1f57b43f5224f8",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "wa_document",
+      "filename": "sample03_screenshot_dummy.png",
+      "sha256_before": "d134ff41d244f6a1160d3acd8388422b8008ec8b56e7fb68f3a36553893644c4",
+      "sha256_after": "d134ff41d244f6a1160d3acd8388422b8008ec8b56e7fb68f3a36553893644c4",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "wa_standard",
+      "filename": "sample01_camera_dummy.jpeg.jpeg",
+      "sha256_before": "040620380ce97d6c0b0d3c9f1ec09b951f749125f7dab59f2b853353ede240f9",
+      "sha256_after": "040620380ce97d6c0b0d3c9f1ec09b951f749125f7dab59f2b853353ede240f9",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "wa_standard",
+      "filename": "sample02_edited_dummy.jpeg.jpeg",
+      "sha256_before": "11882a0cde01d1921f7d6d9a0890551527e9e34a120b16b03adb4fe6075d815c",
+      "sha256_after": "11882a0cde01d1921f7d6d9a0890551527e9e34a120b16b03adb4fe6075d815c",
+      "read_only_verified": true
+    },
+    {
+      "role": "transmitted",
+      "platform_mode": "wa_standard",
+      "filename": "sample03_screenshot_dummy.jpeg.jpeg",
+      "sha256_before": "ee2111e280b04d5b29902ae16e155368a71fc5e760fb164c440c55f08b0e2451",
+      "sha256_after": "ee2111e280b04d5b29902ae16e155368a71fc5e760fb164c440c55f08b0e2451",
+      "read_only_verified": true
+    }
+  ]
+}

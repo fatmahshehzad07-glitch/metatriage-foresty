@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+results/demo_run/
+results/demo_baseline_manifest.json
+evidence/demo_simulated/
+
+docs/
+scripts/
+screenshots/
